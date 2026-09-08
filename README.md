@@ -1,5 +1,5 @@
 # Agência Egon
 
-Site institucional / portfólio em preto e violeta.
+Site institucional.
 
-Stack: HTML, CSS e JS estático.
+Abra index.html no navegador ou ative GitHub Pages.
