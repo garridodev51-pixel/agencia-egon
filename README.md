@@ -1,6 +1,5 @@
 # Agência Egon
 
-Site institucional em preto e roxo.
+Site institucional / portfólio em preto e violeta.
 
-Prévia online temporária:
-https://dazzling-neon-ya74ua8.shipstatic.com
+Stack: HTML, CSS e JS estático.

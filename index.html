@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Agência Egon — Estratégia, design e performance</title>
-  <meta name="description" content="A Agência Egon cria marcas, sites e campanhas com estética premium e foco em resultado. Preto, roxo e atitude." />
+  <meta name="description" content="A Agência Egon cria marcas, sites e campanhas com estética premium e foco em resultado. Preto, violeta e atitude." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -14,7 +14,7 @@
   <header class="nav">
     <div class="nav-inner">
       <a class="brand" href="#inicio">EGON</a>
-      <nav class="nav-links">
+      <nav class="nav-links" id="navLinks">
         <a href="#agencia">Agência</a>
         <a href="#servicos">Serviços</a>
         <a href="#metodo">Método</a>
@@ -22,22 +22,135 @@
         <a href="#contato">Contato</a>
       </nav>
       <a class="nav-cta" href="#contato">Começar projeto</a>
-      <button class="burger" aria-label="Abrir menu">☰</button>
+      <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
     </div>
   </header>
   <main>
     <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
       <div class="wrap">
         <p class="eyebrow">Agência criativa</p>
         <h1>Marcas que ocupam <span>espaço.</span></h1>
-        <p>A Egon une estratégia, design e performance para construir presença forte — visualmente sofisticada e comercialmente precisa.</p>
+        <p class="lead">A Egon une estratégia, design e performance para construir presença forte — visualmente sofisticada e comercialmente precisa.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#contato">Quero um projeto</a>
           <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
         </div>
+        <div class="stats">
+          <div><strong>360°</strong><span>branding ao tráfego</span></div>
+          <div><strong>1:1</strong><span>atenção em cada conta</span></div>
+          <div><strong>BR</strong><span>atuação nacional</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="agencia">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">A agência</p>
+          <h2>Menos ruído.<br />Mais assinatura.</h2>
+        </div>
+        <div class="prose">
+          <p>Trabalhamos com marcas que querem parecer caras — e vender como tal.</p>
+          <p>A Agência Egon nasceu para quem cansou de comunicação genérica. Não entregamos volume. Entregamos direção.</p>
+          <p>Time enxuto, execução premium e linguagem visual consistente. Estúdio e processo criativo em preto e violeta.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section alt" id="servicos">
+      <div class="wrap">
+        <p class="eyebrow">O que fazemos</p>
+        <h2>Serviços com cara de marca grande.</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="icon">◈</span>
+            <h3>Branding</h3>
+            <p>Nome, identidade, tom de voz e sistema visual para a marca não se perder no feed.</p>
+          </article>
+          <article class="card">
+            <span class="icon">◇</span>
+            <h3>Sites e landing</h3>
+            <p>Páginas que posicionam e convertem. Estética premium com estrutura pensada para resultado.</p>
+          </article>
+          <article class="card">
+            <span class="icon">▣</span>
+            <h3>Performance</h3>
+            <p>Campanhas e criativos com leitura comercial. Tráfego alinhado à identidade da marca.</p>
+          </article>
+          <article class="card">
+            <span class="icon">◎</span>
+            <h3>Conteúdo</h3>
+            <p>Direção de arte e peças para redes. Presença contínua sem parecer fábrica de posts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="metodo">
+      <div class="wrap">
+        <p class="eyebrow">Método</p>
+        <h2>Do briefing à presença.</h2>
+        <ol class="steps">
+          <li><strong>Diagnóstico</strong><p>Lemos o momento do negócio, o mercado e o que a marca já comunica — sem teatro.</p></li>
+          <li><strong>Direção</strong><p>Definimos posicionamento, visual e tom. Uma linha clara para tudo que vier depois.</p></li>
+          <li><strong>Execução</strong><p>Identidade, site, campanha ou conteúdo. Entrega fechada, não rascunho infinito.</p></li>
+          <li><strong>Performance</strong><p>Ajustamos o que está no ar. Presença que ocupa espaço e gera movimento.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section alt" id="projetos">
+      <div class="wrap">
+        <p class="eyebrow">Portfólio</p>
+        <h2>Cases ilustrativos</h2>
+        <p class="note">Substitua pelos projetos reais da Egon quando quiser.</p>
+        <div class="projects">
+          <article class="project">
+            <div class="project-visual v1"></div>
+            <p class="tag">Branding + site</p>
+            <h3>Noir Atelier</h3>
+            <p>Identidade noturna para marca de moda contemporânea.</p>
+          </article>
+          <article class="project">
+            <div class="project-visual v2"></div>
+            <p class="tag">Performance</p>
+            <h3>Violeta Lab</h3>
+            <p>Landing e campanha que transformou tráfego em agenda cheia.</p>
+          </article>
+          <article class="project">
+            <div class="project-visual v3"></div>
+            <p class="tag">Identidade</p>
+            <h3>Casa Lumen</h3>
+            <p>Sistema visual e tom de voz para estúdio de arquitetura.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section contact" id="contato">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos criar a próxima marca inesquecível.</h2>
+          <p class="lead">Conte o momento do seu negócio. Retornamos com leitura honesta e um caminho possível.</p>
+          <ul class="contact-list">
+            <li><span>E-mail</span> <a href="mailto:contato@agenciaegon.com.br">contato@agenciaegon.com.br</a></li>
+            <li><span>WhatsApp</span> <a href="https://wa.me/5521999990000" target="_blank" rel="noopener">(21) 99999-0000</a></li>
+            <li><span>Base</span> Atendimento online no Brasil</li>
+          </ul>
+        </div>
+        <form class="form" id="contactForm">
+          <label>Nome<input type="text" name="nome" required placeholder="Seu nome" /></label>
+          <label>E-mail ou WhatsApp<input type="text" name="contato" required placeholder="Como te encontramos" /></label>
+          <label>Sobre o projeto<textarea name="mensagem" rows="5" required placeholder="O que você quer construir?"></textarea></label>
+          <button type="submit" class="btn btn-primary">Enviar conversa</button>
+          <p class="form-ok" id="formOk" hidden>Recebido. Vamos responder em breve.</p>
+        </form>
       </div>
     </section>
   </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="brand">EGON</span>
+      <p>© 2026 Agência Egon. Estratégia, design e performance.</p>
+    </div>
+  </footer>
   <script src="js/main.js"></script>
 </body>
 </html>
