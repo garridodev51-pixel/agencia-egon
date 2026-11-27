@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janaína — Egon Agência</title>
+<meta name="description" content="Portfólio de Janaína Rodrigues Fontes, creator, videomaker e storymaker da Egon Agência.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confiante, próxima, de quem cria conteúdo todo dia
+   IDEA: um perfil de criadora — foto como capa, a tela do celular como palco
+   PICTURE: retrato de estúdio da Jana em moldura violeta, luz radial atrás
+   COLOUR and TYPE: preto Egon #07060B, violeta #8B5CF6, lilás #C4B5FD; Syne + Manrope
+   LAYOUT: capa com foto e nome, sobre, o que ela faz, trabalhos, contato */
+:root{color-scheme:dark;--bg:#07060B;--panel:#0E0B16;--panel2:#120E1C;--ink:#F4F0FF;--mute:#B7ADC8;--lilac:#C4B5FD;--violet:#8B5CF6;--line:rgba(180,140,255,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Manrope',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--lilac)}a:hover{color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--lilac);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+header{position:sticky;top:0;z-index:5;background:rgba(7,6,11,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{font-family:'Syne',sans-serif;font-weight:800;font-size:20px;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+.brand small{font-family:'Manrope',sans-serif;font-weight:500;font-size:13px;letter-spacing:0;color:var(--mute);margin-left:8px}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{color:var(--mute);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:10px}
+.nav nav a:hover{color:var(--ink);background:var(--panel)}
+.hero{position:relative;padding:clamp(40px,6vw,88px) 0 clamp(48px,6vw,96px);overflow:hidden}
+.glow{position:absolute;width:720px;height:720px;right:-200px;top:-260px;background:radial-gradient(circle,rgba(139,92,246,.34),transparent 66%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.photo{padding:12px;background:var(--panel2);border:1px solid rgba(180,140,255,.24);border-radius:24px;box-shadow:0 30px 80px -30px rgba(139,92,246,.45)}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:16px}
+.kicker{color:var(--lilac);font-weight:600;font-size:15px;margin:0}
+h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(56px,10vw,120px);line-height:.95;margin:10px 0 0;color:var(--lilac)}
+.full{font-family:'Syne',sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,26px);margin:14px 0 0}
+.role{color:var(--mute);font-weight:600;font-size:16px;margin:6px 0 0}
+.rule{width:120px;border-top:2px solid rgba(196,181,253,.5);margin:28px 0 22px}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:56ch;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn-primary{background:var(--violet);color:#fff}.btn-primary:hover{background:#7C4DF0;color:#fff}
+.btn-ghost{border:1px solid rgba(196,181,253,.4);color:var(--ink)}.btn-ghost:hover{background:var(--panel)}
+section.band{padding:clamp(48px,6vw,96px) 0;border-top:1px solid var(--line)}
+section.alt{background:var(--panel)}
+h2{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin:6px 0 0;text-wrap:balance}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:18px;padding:24px 22px;display:flex;flex-direction:column;gap:12px}
+.card svg{width:28px;height:28px}
+.card h3{font-family:'Syne',sans-serif;font-weight:700;font-size:21px;margin:0}
+.card p{margin:0;color:var(--mute)}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.work{display:flex;flex-direction:column;gap:10px;padding:22px;background:var(--panel2);border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink)}
+.work:hover{border-color:rgba(196,181,253,.5)}
+.work .url{font-size:14px;color:var(--lilac);overflow-wrap:anywhere}
+.empty{margin-top:28px;padding:28px;border:1px dashed rgba(196,181,253,.35);border-radius:18px;color:var(--mute);max-width:640px}
+.empty strong{color:var(--ink)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.contact li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.contact li span{color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.work{position:relative}
+.work{padding:12px 12px 18px}.work>:not(.cover){padding:0 6px}
+.cover{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:9/16;background:#1A1228;margin-bottom:6px}
+.cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.work:hover .cover img{transform:scale(1.03)}
+.play{position:absolute;left:12px;bottom:12px;width:42px;height:42px;border-radius:50%;background:var(--violet);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.play svg{width:18px;height:18px}
+.work .meta{font-size:13px;font-weight:600;color:var(--lilac)}
+.work strong{font-family:'Syne',sans-serif;font-size:18px;line-height:1.25}
+.work .views{font-size:14px;color:var(--ink)}
+.work .url{font-size:13px;color:var(--mute)}
+h3.group{font-family:'Syne',sans-serif;font-size:22px;margin:44px 0 0}
+h3.group+.works{margin-top:18px}
+.note{color:var(--mute);font-size:14px;margin:28px 0 0}
+.works{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+@media(max-width:860px){.hero-grid,.contact{grid-template-columns:minmax(0,1fr)}.photo{max-width:440px}.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.nav nav{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cover img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">EGON<small>Janaína</small></a>
+    <nav aria-label="Seções">
+      <a href="#sobre">Sobre</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="photo">
+        <img src="janaina.jpg" alt="Janaína Rodrigues Fontes sorrindo com o celular na mão, vestindo a camiseta da Egon Agência" width="619" height="900">
+      </div>
+      <div>
+        <p class="kicker">Equipe Egon Agência</p>
+        <h1>Janaína</h1>
+        <p class="full">Janaína Rodrigues Fontes</p>
+        <p class="role">Creator, videomaker e storymaker</p>
+        <div class="rule"></div>
+        <p class="lead">Na Egon, Janaína cria conteúdo, grava e edita vídeos e produz os stories que mantêm as marcas presentes no dia a dia das redes.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#trabalhos">Ver trabalhos</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/janaina__fontes/" target="_blank" rel="noopener">@janaina__fontes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="sobre">
+    <div class="wrap">
+      <p class="kicker">O que ela faz</p>
+      <h2>Conteúdo do roteiro ao story.</h2>
+      <div class="cards">
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6L20 9.4l-4 4 1 5.6-5-2.8-5 2.8 1-5.6-4-4 5.4-.8z"/></svg>
+          <h3>Creator</h3>
+          <p>Ideias e conteúdo pensados para cada marca atendida pela Egon.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>
+          <h3>Videomaker</h3>
+          <p>Gravação e edição de vídeos para as redes sociais.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+          <h3>Storymaker</h3>
+          <p>Stories que mostram o dia a dia das marcas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="trabalhos">
+    <div class="wrap">
+      <p class="kicker">Trabalhos</p>
+      <h2>Reels da Jana</h2>
+      <p class="lead" style="margin-top:14px">Campanhas para marcas e conteúdos autorais no perfil <a href="https://www.instagram.com/janaina__fontes/" target="_blank" rel="noopener">@janaina__fontes</a> (9.188 seguidores).</p>
+      <h3 class="group">Para marcas</h3>
+      <div class="works" id="worksMarcas"></div>
+      <h3 class="group">Creator e trends</h3>
+      <div class="works" id="worksCreator"></div>
+      <p class="note">Visualizações contadas no Instagram em 27 de novembro de 2026.</p>
+    </div>
+  </section>
+
+  <section class="band alt" id="contato">
+    <div class="wrap contact">
+      <div>
+        <p class="kicker">Contato</p>
+        <h2>Quer conteúdo assim para a sua marca?</h2>
+        <p class="lead" style="margin-top:16px">Fale com a Egon Agência, em Carutapera (MA).</p>
+      </div>
+      <ul>
+        <li><span>Instagram</span><a href="https://www.instagram.com/egon.agencia/" target="_blank" rel="noopener">@egon.agencia</a></li>
+        <li><span>Agência</span>Egon Agência · Carutapera, MA</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Janaína Rodrigues Fontes · Egon Agência</span>
+    <span>© 2026 Egon Agência</span>
+  </div>
+</footer>
+
+<script>
+{
+  const works = [
+    {grupo:'marcas', titulo:'Primeiro dia de Black Friday', cliente:'iConect', data:'26 nov 2026', views:'9.192', id:'DgOgllEBpYP'},
+    {grupo:'marcas', titulo:'Super Black Friday', cliente:'Ótica', data:'25 nov 2026', views:'2.113', id:'DgLcDswhHAU'},
+    {grupo:'marcas', titulo:'"O proprietário foi detido…"', cliente:'Farma Nunes', data:'24 nov 2026', views:'24,1 mil', id:'DgIOWiqRtKT'},
+    {grupo:'marcas', titulo:'iPhone por R$ 599,90 — ofertas de Black Friday', cliente:'Black Friday', data:'23 nov 2026', views:'15,2 mil', id:'DgGS6WAynj9'},
+    {grupo:'marcas', titulo:'A Black Friday está chegando', cliente:'Ótica Provisa', data:'20 nov 2026', views:'4.182', id:'Df-knaTSdB3'},
+    {grupo:'marcas', titulo:'Unhas impecáveis e terapia inclusa', cliente:'Nail designer', data:'14 nov 2026', views:'5.273', id:'DfuiB_qhT-w'},
+    {grupo:'marcas', titulo:'Gummy com 20% de desconto', cliente:'Farma Nunes', data:'5 nov 2026', views:'2.508', id:'DfX0Q4auGy1'},
+    {grupo:'creator', titulo:'Ganhamos…', cliente:'Creator', data:'17 nov 2026', views:'5.873', id:'Df4IkhsyZ7h'},
+    {grupo:'creator', titulo:'Capricha no tiro', cliente:'Trend', data:'15 nov 2026', views:'3.569', id:'DfyDaqfhIBa'},
+    {grupo:'creator', titulo:'Trend de marketing', cliente:'Trend', data:'11 nov 2026', views:'5.377', id:'DfmPAImN0c8'},
+    {grupo:'creator', titulo:'Nunca me ocorreu', cliente:'Trend', data:'3 nov 2026', views:'5.795', id:'DfUuppxy9xd'},
+    {grupo:'creator', titulo:'Vida de CLT no feriado', cliente:'Humor', data:'2 nov 2026', views:'5.864', id:'DfQRscdy2Mx'}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const card = w => { const url = 'https://www.instagram.com/reel/' + w.id + '/'; return `<a class="work" href="${url}" target="_blank" rel="noopener"><span class="cover"><img src="capas/${w.id}.jpg" alt="Capa do reel: ${esc(w.titulo)}" loading="lazy" width="216" height="384"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></span><span class="meta">${esc(w.cliente)} · ${esc(w.data)}</span><strong>${esc(w.titulo)}</strong><span class="views">${esc(w.views)} visualizações</span><span class="url">instagram.com/reel/${esc(w.id)}</span></a>`; };
+  document.getElementById('worksMarcas').innerHTML = works.filter(w => w.grupo === 'marcas').map(card).join('');
+  document.getElementById('worksCreator').innerHTML = works.filter(w => w.grupo === 'creator').map(card).join('');
+}
+</script>
+</body>
+</html>
