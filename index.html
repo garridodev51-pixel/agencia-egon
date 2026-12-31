@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Agência Egon — Estratégia, design e performance</title>
-  <meta name="description" content="A Agência Egon cria marcas, sites e campanhas com estética premium e foco em resultado. Preto, violeta e atitude." />
+  <title>Egon Agência — Fotografia, vídeo e design em Carutapera</title>
+  <meta name="claude:search" content="Site institucional da Egon Agência, de Carutapera, Maranhão. Mostra serviços de fotografia, vídeo, design e redes sociais, trabalhos reais, vídeos, equipe e contato por WhatsApp. Visual escuro em preto e violeta." />
+  <meta name="description" content="Ensaios fotográficos, vídeos, cobertura de eventos, design, motion e gestão de Instagram. Egon Agência, em Carutapera, Maranhão." />
+  <link rel="icon" href="img/logo-egon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -13,74 +15,131 @@
 <body>
   <header class="nav">
     <div class="nav-inner">
-      <a class="brand" href="#inicio">EGON</a>
+      <a class="brand" href="#inicio">EGON <small>AGÊNCIA</small></a>
       <nav class="nav-links" id="navLinks">
+        <a href="#parceiras">Parceiras</a>
         <a href="#agencia">Agência</a>
         <a href="#servicos">Serviços</a>
-        <a href="#metodo">Método</a>
-        <a href="#projetos">Projetos</a>
+        <a href="#projetos">Trabalhos</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#equipe">Equipe</a>
         <a href="#contato">Contato</a>
       </nav>
       <a class="nav-cta" href="#contato">Começar projeto</a>
-      <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">☰</button>
     </div>
   </header>
   <main>
     <section class="hero" id="inicio">
-      <div class="hero-glow"></div>
+      <img class="hero-photo" src="img/quadrilha-revelacao.jpg" alt="Par da Quadrilha Cia Revelação em trajes azuis e dourados, em ensaio feito pela Egon" />
       <div class="wrap">
-        <p class="eyebrow">Agência criativa</p>
+        <p class="eyebrow">Audiovisual e comunicação · Carutapera, MA</p>
         <h1>Marcas que ocupam <span>espaço.</span></h1>
-        <p class="lead">A Egon une estratégia, design e performance para construir presença forte — visualmente sofisticada e comercialmente precisa.</p>
+        <p class="lead">A Egon fotografa, filma, desenha e cuida das redes de marcas, eventos e manifestações culturais.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#contato">Quero um projeto</a>
-          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
-        </div>
-        <div class="stats">
-          <div><strong>360°</strong><span>branding ao tráfego</span></div>
-          <div><strong>1:1</strong><span>atenção em cada conta</span></div>
-          <div><strong>BR</strong><span>atuação nacional</span></div>
+          <a class="btn btn-primary" href="#contato">Pedir orçamento</a>
+          <a class="btn btn-ghost" href="#projetos">Ver trabalhos</a>
         </div>
       </div>
     </section>
+    <style>
+/* Nossas parceiras */
+.partners { padding: 64px 0; }
+.partners h2 { font-size: clamp(28px, 3.6vw, 40px); margin-bottom: 8px; }
+.partners .lead { margin: 0 0 28px; }
+.partners ul { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px 16px; }
+.partners li > div { height: 120px; padding: 18px; border-radius: 16px; display: grid; place-items: center; border: 1px solid var(--line); }
+.partners img { display: block; width: 100%; height: 82px; object-fit: contain; }
+.partners span { display: block; margin-top: 8px; text-align: center; font-size: 14px; color: var(--muted); }
+.partners .only-name { background: #1a1228; font: 700 20px/1.2 Syne, sans-serif; text-align: center; }
+@media (max-width: 800px) { .partners ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nav-links { gap: 0; } }
+.partners .wrap { position: relative; }
+.partners .only-name { font-size: 18px; }
+.partners li { flex: none; width: 200px; }
+.pause { position: absolute; right: 0; bottom: 24px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--ink); font: 600 14px Manrope, sans-serif; cursor: pointer; }
+.pause[hidden] { display: none; }
+.marquee { overflow: hidden; }
+.partners ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 16px; padding: 0 20px; }
+/* A lista é repetida 4 vezes pelo main.js; andar 25% volta ao mesmo desenho. */
+.marquee.run ul { flex-wrap: nowrap; justify-content: flex-start; gap: 0; padding: 0; width: max-content; animation: passar 45s linear infinite; }
+.marquee.run li { margin-right: 16px; }
+.marquee.paused ul { animation-play-state: paused; }
+@keyframes passar { to { transform: translateX(-25%); } }
+@media (max-width: 800px) { .partners li { width: 160px; } .pause { position: static; margin: -12px 0 20px; } .pause[hidden] { display: none; } }
+    </style>
+    <section class="section alt partners" id="parceiras">
+      <div class="wrap">
+        <h2>Nossas parceiras</h2>
+        <p class="lead">Empresas com quem a Egon trabalha.</p>
+        <button class="pause" id="pausePartners" type="button" hidden>Pausar</button>
+      </div>
+      <div class="marquee" id="marquee">
+        <ul>
+          <li><div style="background:#17120a"><img src="img/parceiras/o-camarote.png" alt="" /></div><span>O Camarote</span></li>
+          <li><div style="background:#fff"><img src="img/parceiras/center-luz.png" alt="" /></div><span>Center Luz</span></li>
+          <li><div style="background:#e41f26"><img src="img/parceiras/farmafama.png" alt="" /></div><span>FarmaFama</span></li>
+          <li><div style="background:#17131f"><img src="img/parceiras/keeuze.svg" alt="" /></div><span>Keeuze</span></li>
+          <li><div style="background:#fff"><img src="img/parceiras/luciano-magazine.png" alt="" /></div><span>Luciano Magazine</span></li>
+          <li><div style="background:#fff"><img src="img/parceiras/corpo-ideal.png" alt="" /></div><span>Corpo Ideal</span></li>
+          <li><div style="background:#fff"><img src="img/parceiras/otica-provisa.png" alt="" /></div><span>Ótica ProVisa</span></li>
+          <li><div style="background:#faf5e8"><img src="img/parceiras/desapego-da-di.png" alt="" /></div><span>Desapego da Di</span></li>
+          <li><div class="only-name">Mini Mix</div></li>
+          <li><div class="only-name">CMOC Aurizona</div></li>
+          <li><div class="only-name">Dr. Fábio e Dr. Capistrano</div></li>
+        </ul>
+      </div>
+    </section>
+    <script>
+{
+  // Passa sozinha. Quem pede menos movimento no aparelho vê parado e pode ligar no botão.
+  const marquee = document.getElementById("marquee");
+  const btn = document.getElementById("pausePartners");
+  const list = marquee.querySelector("ul");
+  const originals = [...list.children];
+  let on = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const start = () => {
+    if (marquee.classList.contains("run")) return;
+    for (let i = 0; i < 3; i++) originals.forEach((li) => {
+      const copy = li.cloneNode(true);
+      copy.setAttribute("aria-hidden", "true");
+      list.append(copy);
+    });
+    marquee.classList.add("run");
+  };
+  const show = () => {
+    if (on) start();
+    marquee.classList.toggle("paused", !on);
+    btn.textContent = on ? "Pausar" : "▶ Passar logos";
+    btn.hidden = false;
+  };
+  btn.addEventListener("click", () => { on = !on; show(); });
+  show();
+}
+    </script>
     <section class="section" id="agencia">
       <div class="wrap split">
         <div>
           <p class="eyebrow">A agência</p>
-          <h2>Menos ruído.<br />Mais assinatura.</h2>
+          <h2>De quatro amigos a uma equipe completa.</h2>
         </div>
         <div class="prose">
-          <p>Trabalhamos com marcas que querem parecer caras — e vender como tal.</p>
-          <p>A Agência Egon nasceu para quem cansou de comunicação genérica. Não entregamos volume. Entregamos direção.</p>
-          <p>Time enxuto, execução premium e linguagem visual consistente. Estúdio e processo criativo em preto e violeta.</p>
+          <p>A Egon nasceu em outubro de 2024, em Carutapera, criada por quatro amigos com o nome de Agência KW. Em 2026, virou Egon Agência.</p>
+          <p>Hoje reunimos fotografia, vídeo, design, motion e redes sociais na mesma equipe. Quem tem uma ideia encontra aqui do ensaio à publicação.</p>
+          <p>Desde o início, valorizar a cultura local é um dos nossos maiores compromissos.</p>
         </div>
       </div>
     </section>
     <section class="section alt" id="servicos">
       <div class="wrap">
         <p class="eyebrow">O que fazemos</p>
-        <h2>Serviços com cara de marca grande.</h2>
+        <h2>Da foto ao feed.</h2>
         <div class="cards">
-          <article class="card">
-            <span class="icon">◈</span>
-            <h3>Branding</h3>
-            <p>Nome, identidade, tom de voz e sistema visual para a marca não se perder no feed.</p>
-          </article>
-          <article class="card">
-            <span class="icon">◇</span>
-            <h3>Sites e landing</h3>
-            <p>Páginas que posicionam e convertem. Estética premium com estrutura pensada para resultado.</p>
-          </article>
-          <article class="card">
-            <span class="icon">▣</span>
-            <h3>Performance</h3>
-            <p>Campanhas e criativos com leitura comercial. Tráfego alinhado à identidade da marca.</p>
-          </article>
-          <article class="card">
-            <span class="icon">◎</span>
-            <h3>Conteúdo</h3>
-            <p>Direção de arte e peças para redes. Presença contínua sem parecer fábrica de posts.</p>
-          </article>
+          <article class="card"><h3>Ensaios fotográficos</h3><p>Externos e em estúdio, com direção do início ao fim.</p></article>
+          <article class="card"><h3>Produção de vídeos</h3><p>Comerciais, institucionais, culturais e publicitários.</p></article>
+          <article class="card"><h3>Cobertura de eventos</h3><p>Fotografia e vídeo de festas, competições e apresentações.</p></article>
+          <article class="card"><h3>Design gráfico</h3><p>Identidades visuais e peças para divulgação.</p></article>
+          <article class="card"><h3>Motion design</h3><p>Peças animadas para marcas e conteúdos.</p></article>
+          <article class="card"><h3>Gestão de Instagram</h3><p>Assessoria e gerenciamento de perfis, com conteúdo de creator.</p></article>
         </div>
       </div>
     </section>
@@ -89,37 +148,50 @@
         <p class="eyebrow">Método</p>
         <h2>Do briefing à presença.</h2>
         <ol class="steps">
-          <li><strong>Diagnóstico</strong><p>Lemos o momento do negócio, o mercado e o que a marca já comunica — sem teatro.</p></li>
-          <li><strong>Direção</strong><p>Definimos posicionamento, visual e tom. Uma linha clara para tudo que vier depois.</p></li>
-          <li><strong>Execução</strong><p>Identidade, site, campanha ou conteúdo. Entrega fechada, não rascunho infinito.</p></li>
-          <li><strong>Performance</strong><p>Ajustamos o que está no ar. Presença que ocupa espaço e gera movimento.</p></li>
+          <li><strong>Diagnóstico</strong><p>Entendemos o que você precisa, para quem é e quando precisa ficar pronto.</p></li>
+          <li><strong>Direção</strong><p>Definimos a ideia, as referências, os locais e o roteiro antes de começar.</p></li>
+          <li><strong>Execução</strong><p>Ensaio, gravação, design ou conteúdo, feitos pela nossa própria equipe.</p></li>
+          <li><strong>Entrega</strong><p>Editamos, revisamos com você e deixamos tudo pronto para publicar.</p></li>
         </ol>
       </div>
     </section>
     <section class="section alt" id="projetos">
       <div class="wrap">
-        <p class="eyebrow">Portfólio</p>
-        <h2>Cases ilustrativos</h2>
-        <p class="note">Substitua pelos projetos reais da Egon quando quiser.</p>
+        <p class="eyebrow">Trabalhos</p>
+        <h2>O que já passou pela nossa lente.</h2>
         <div class="projects">
-          <article class="project">
-            <div class="project-visual v1"></div>
-            <p class="tag">Branding + site</p>
-            <h3>Noir Atelier</h3>
-            <p>Identidade noturna para marca de moda contemporânea.</p>
-          </article>
-          <article class="project">
-            <div class="project-visual v2"></div>
-            <p class="tag">Performance</p>
-            <h3>Violeta Lab</h3>
-            <p>Landing e campanha que transformou tráfego em agenda cheia.</p>
-          </article>
-          <article class="project">
-            <div class="project-visual v3"></div>
-            <p class="tag">Identidade</p>
-            <h3>Casa Lumen</h3>
-            <p>Sistema visual e tom de voz para estúdio de arquitetura.</p>
-          </article>
+          <figure class="project"><img src="img/festividade-sao-sebastiao.jpg" alt="Padre benze o mastro coberto de folhas, cercado por fiéis" loading="lazy" style="object-position:50% 45%" /><figcaption><h3>Festividade de São Sebastião</h3><p>Registro cultural · 2026</p></figcaption></figure>
+          <figure class="project"><img src="img/trilha-da-resenha.jpg" alt="Ciclista comemora durante a Trilha da Resenha" loading="lazy" style="object-position:50% 25%" /><figcaption><h3>Trilha da Resenha</h3><p>Cobertura de evento · 2026</p></figcaption></figure>
+          <figure class="project"><img src="img/boi-brilho.jpg" alt="Brincante do Boi Brilho de São João com chapéu bordado e tambor" loading="lazy" style="object-position:45% 40%" /><figcaption><h3>Boi Brilho de São João</h3><p>Cobertura de apresentação · 2026</p></figcaption></figure>
+          <figure class="project"><img src="img/dia-da-familia-cmoc.jpg" alt="Quatro convidados diante do painel do Dia da Família da CMOC" loading="lazy" style="object-position:50% 30%" /><figcaption><h3>Dia da Família · CMOC</h3><p>Mineração Aurizona · 2026</p></figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="videos">
+      <div class="wrap">
+        <p class="eyebrow">Vídeos e motion</p>
+        <h2>Dê o play.</h2>
+        <ul class="videos">
+          <li><a href="https://www.instagram.com/reel/DRQH_mXkY_T/" target="_blank" rel="noopener"><strong>Registro aéreo de Carutapera</strong><span>Vídeo · 2025</span><em>instagram.com/reel/DRQH_mXkY_T</em></a></li>
+          <li><a href="https://www.instagram.com/reel/DXFlA0yE72x/" target="_blank" rel="noopener"><strong>Trilha da Resenha</strong><span>Cobertura · 2026</span><em>instagram.com/reel/DXFlA0yE72x</em></a></li>
+          <li><a href="https://www.instagram.com/reel/DZRDFVux0os/" target="_blank" rel="noopener"><strong>Trajes das índias, Boi Brilho de São João</strong><span>Vídeo · 2026</span><em>instagram.com/reel/DZRDFVux0os</em></a></li>
+          <li><a href="https://www.instagram.com/reel/DPfAqfUDSA_/" target="_blank" rel="noopener"><strong>Mãe do rio</strong><span>Ensaio artístico · 2025</span><em>instagram.com/reel/DPfAqfUDSA_</em></a></li>
+          <li><a href="https://www.instagram.com/reel/DcznDk5siyZ/" target="_blank" rel="noopener"><strong>Aniversário de 1 ano</strong><span>Cobertura · 2026</span><em>instagram.com/reel/DcznDk5siyZ</em></a></li>
+          <li><a href="https://www.instagram.com/reel/DHqhZAfOj8d/" target="_blank" rel="noopener"><strong>Anúncio em motion</strong><span>Motion · 2025</span><em>instagram.com/reel/DHqhZAfOj8d</em></a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section alt" id="equipe">
+      <div class="wrap">
+        <p class="eyebrow">Equipe</p>
+        <h2>Quem faz a Egon.</h2>
+        <div class="team">
+          <figure><img src="img/tom.jpg" alt="Tom" loading="lazy" /><figcaption><h3>Tom</h3><p>Design e motion</p></figcaption></figure>
+          <figure><img src="img/junior.jpg" alt="Junior Amorim" loading="lazy" /><figcaption><h3>Junior Amorim</h3><p>Designer</p></figcaption></figure>
+          <figure><img src="img/weslles.jpg" alt="Weslles Queiroz" loading="lazy" /><figcaption><h3>Weslles Queiroz</h3><p>Videomaker</p></figcaption></figure>
+          <figure><img src="img/jailson.jpg" alt="Jailson Garrido" loading="lazy" /><figcaption><h3>Jailson Garrido</h3><p>Fotógrafo</p></figcaption></figure>
+          <figure><img src="img/janaina.jpg" alt="Janaína Fontes" loading="lazy" /><figcaption><h3>Janaína Fontes</h3><p>Creator, videomaker e storymaker</p></figcaption></figure>
+          <figure><img src="img/yann.jpg" alt="Yann Vinícius" loading="lazy" /><figcaption><h3>Yann Vinícius</h3><p>Social media</p></figcaption></figure>
         </div>
       </div>
     </section>
@@ -127,28 +199,28 @@
       <div class="wrap split">
         <div>
           <p class="eyebrow">Contato</p>
-          <h2>Vamos criar a próxima marca inesquecível.</h2>
-          <p class="lead">Conte o momento do seu negócio. Retornamos com leitura honesta e um caminho possível.</p>
+          <h2>Conte a sua ideia para a gente.</h2>
+          <p class="lead">Orçamentos, projetos e parcerias. A mensagem vai direto para o nosso WhatsApp.</p>
           <ul class="contact-list">
-            <li><span>E-mail</span> <a href="mailto:contato@agenciaegon.com.br">contato@agenciaegon.com.br</a></li>
-            <li><span>WhatsApp</span> <a href="https://wa.me/5521999990000" target="_blank" rel="noopener">(21) 99999-0000</a></li>
-            <li><span>Base</span> Atendimento online no Brasil</li>
+            <li><span>WhatsApp</span> <a href="https://wa.me/5598970199401" target="_blank" rel="noopener">(98) 97019-9401</a></li>
+            <li><span>E-mail</span> <a href="mailto:egon.empresa07@gmail.com">egon.empresa07@gmail.com</a></li>
+            <li><span>Instagram</span> <a href="https://www.instagram.com/egon.agencia" target="_blank" rel="noopener">@egon.agencia</a></li>
+            <li><span>Base</span> Carutapera, Maranhão</li>
           </ul>
         </div>
         <form class="form" id="contactForm">
-          <label>Nome<input type="text" name="nome" required placeholder="Seu nome" /></label>
-          <label>E-mail ou WhatsApp<input type="text" name="contato" required placeholder="Como te encontramos" /></label>
-          <label>Sobre o projeto<textarea name="mensagem" rows="5" required placeholder="O que você quer construir?"></textarea></label>
-          <button type="submit" class="btn btn-primary">Enviar conversa</button>
-          <p class="form-ok" id="formOk" hidden>Recebido. Vamos responder em breve.</p>
+          <label>Nome<input type="text" id="nome" name="nome" autocomplete="name" required /></label>
+          <label>O que você precisa?<select id="servico" name="servico"><option>Ensaios fotográficos</option><option>Produção de vídeos</option><option>Cobertura de eventos</option><option>Design gráfico</option><option>Motion design</option><option>Gestão de Instagram</option><option>Outro</option></select></label>
+          <label>Sobre o projeto<textarea id="mensagem" name="mensagem" rows="5" required placeholder="Data, local e o que você imagina"></textarea></label>
+          <a class="btn btn-primary" id="waSend" href="https://wa.me/5598970199401" target="_blank" rel="noopener">Continuar no WhatsApp</a>
         </form>
       </div>
     </section>
   </main>
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span class="brand">EGON</span>
-      <p>© 2026 Agência Egon. Estratégia, design e performance.</p>
+      <img src="img/logo-egon.png" alt="Egon Agência" width="64" />
+      <p>© 2026 Egon Agência · Carutapera, Maranhão</p>
     </div>
   </footer>
   <script src="js/main.js"></script>
